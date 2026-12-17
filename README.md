@@ -70,7 +70,7 @@ I enjoy turning ideas into working software: from APIs and ML pipelines to AI-po
 
 </div>
 
-## 🚀 Featured projects
+## 🚀 Featured AI / ML projects
 
 > **Latest build — InterviewAI Voice Interview Studio**
 >
@@ -84,9 +84,9 @@ I enjoy turning ideas into working software: from APIs and ML pipelines to AI-po
 
 ### [AI Smart Mock Interview](https://github.com/Prashantpowar45/AI-Smart-Mock-Interview)
 
-AI-powered interview preparation with personalized questions and feedback.
+LLM-based interview question generation, structured answer evaluation, multi-turn probing and resume skill extraction.
 
-`Python` `FastAPI` `PostgreSQL` `JWT` `LLM API`
+`Gemini` `Function Calling` `Python` `FastAPI` `PostgreSQL`
 
 <a href="https://github.com/Prashantpowar45/AI-Smart-Mock-Interview">Explore repository →</a>
 
@@ -95,9 +95,9 @@ AI-powered interview preparation with personalized questions and feedback.
 
 ### [SIRA — Scam Intelligence](https://github.com/Prashantpowar45/SIRA-Scam_Intelligence_and_response_system)
 
-Scam intelligence and response workflows combining AI with security-focused problem solving.
+Team project combining LLM intent scoring, heuristic scam detection, agent orchestration and NLP entity extraction.
 
-`AI/ML` `Cybersecurity` `Intelligent Systems`
+`Gemini` `CrewAI` `spaCy` `FastAPI` `Java`
 
 <a href="https://github.com/Prashantpowar45/SIRA-Scam_Intelligence_and_response_system">Explore repository →</a>
 
@@ -108,26 +108,28 @@ Scam intelligence and response workflows combining AI with security-focused prob
 
 ### [Price Pulse](https://github.com/Prashantpowar45/Price-Pulse)
 
-Practical tracking and analytics application for turning data into useful insights.
+Team project for commodity-price time-series forecasting with Prophet; includes chronological holdout and naive-baseline evaluation.
 
-`Data Analytics` `Web Development`
+`Prophet` `Time Series` `Pandas` `Flask`
 
 <a href="https://github.com/Prashantpowar45/Price-Pulse">Explore repository →</a>
 
 </td>
 <td width="50%" valign="top">
 
-### [SIRA-200 Dataset](https://github.com/Prashantpowar45/SIRA-200-Dataset)
+### [YouTube Comment Sentiment Analysis](https://github.com/Prashantpowar45/Youtube_Comment_Sentiment_Analysis)
 
-Dataset resource supporting experiments in scam-pattern analysis.
+Collaborative NLP notebook with multilingual BERT pseudo-labels, Naive Bayes and TF-IDF Logistic Regression evaluated on a held-out split.
 
-`Datasets` `Machine Learning` `Research`
+`BERT` `NLP` `scikit-learn` `Python`
 
-<a href="https://github.com/Prashantpowar45/SIRA-200-Dataset">Explore repository →</a>
+<a href="https://github.com/Prashantpowar45/Youtube_Comment_Sentiment_Analysis">Explore repository →</a>
 
 </td>
 </tr>
 </table>
+
+**Research data:** [SIRA-200 Dataset](https://github.com/Prashantpowar45/SIRA-200-Dataset) · 200 structured records for ML experiments.
 
 ## 🌍 Open-source contributions
 
